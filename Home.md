@@ -13,6 +13,4 @@ Want to try out some pre-made scripts from the community and see what JavaScript
 
 [Click Here to View](https://www.spigotmc.org/wiki/placeholderapi-javascript-expansion-scripts/)
 
-## Script Tutorial
-
-(coming soon...)
+## [Creating Your First Script](Your First Script)
