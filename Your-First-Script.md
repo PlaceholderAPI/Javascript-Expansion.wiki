@@ -31,6 +31,8 @@ Then, after reloading PAPI (`/papi reload`) you can use your placeholder!
 
 To test it, run `/papi parse %javascript_hello_world%`
 
+And ta-da! ![example](https://i.imgur.com/1RdtmUR.png)
+
 ## Advanced Scripts
 
 You can save data with your script and also access the Bukkit API!
