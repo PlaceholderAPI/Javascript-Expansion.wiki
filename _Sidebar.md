@@ -1,4 +1,4 @@
-### Wiki Links
+### Wiki
 
 **[Home](Home)**
 
@@ -9,7 +9,7 @@
 2. [Player Information](Advanced-Scripts#player-information)
 3. [Server Information](Advanced-Scripts#server-information)
 
-### Other
+### Links
 
 **[Community Scripts](https://www.spigotmc.org/wiki/placeholderapi-javascript-expansion-scripts/)**
 
