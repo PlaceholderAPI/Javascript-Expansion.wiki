@@ -35,6 +35,4 @@ And ta-da! ![example](https://i.imgur.com/1RdtmUR.png)
 
 ## Advanced Scripts
 
-You can save data with your script and also access the Bukkit API!
-
-// coming soon
+After you've learned the basics of placeholder scripts, head on over to [Advanced Scripts](Advanced-Scripts) to learn what you can fully do!
