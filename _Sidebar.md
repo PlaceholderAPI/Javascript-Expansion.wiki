@@ -5,6 +5,7 @@
   - [Arguments](Advanced-Scripts#arguments)
   - [Player Information](Advanced-Scripts#player-information)
   - [Server Information](Advanced-Scripts#server-information)
+  - [Storing Data](Advanced-Scripts#storing-data)
 
 ### Links
 - **[Community Scripts](https://www.spigotmc.org/wiki/placeholderapi-javascript-expansion-scripts/)**
