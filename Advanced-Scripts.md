@@ -86,5 +86,6 @@ Here is an example script that...
 - `Data.remove(key)` removes a key from the data.
 - `Data.set(key, value)` stores a `value` under `key`.
 - `Data.isEmpty()` returns true if the data is empty; else false.
+- `Placeholder.saveData()` saves the current data state to the data file.
 
 // IN PROGRESS
