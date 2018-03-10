@@ -79,7 +79,7 @@ Storing data from within the placeholder script is quite easy. When a placeholde
 Here is an example script that stores how many times a placeholder is viewed.
 
 ```Javascript
-// Location keys are just like YAML files
+// Location keys are just like YAMLConfiguration keys
 var dataLoc = "%player_name%.viewed";
 
 function viewCount() {
