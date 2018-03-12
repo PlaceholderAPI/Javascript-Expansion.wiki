@@ -1,6 +1,6 @@
-JavaScript-Expansion is an expansion for the Spigot plugin [PlaceholderAPI]
+JavaScript-Expansion is an expansion for the Spigot plugin [PlaceholderAPI] (https://www.spigotmc.org/resources/placeholderapi.6245/).
 
-Dev builds: (https://www.spigotmc.org/resources/placeholderapi.6245/). 
+Dev builds: 
 [![Build Status](http://ci.extendedclip.com/job/Javascript-Expansion/badge/icon)](http://ci.extendedclip.com/job/Javascript-Expansion/)
 ## Installation
 
