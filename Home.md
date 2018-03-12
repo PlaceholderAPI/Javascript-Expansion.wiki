@@ -7,6 +7,13 @@ JavaScript-Expansion is an expansion for the Spigot plugin [PlaceholderAPI](http
 3. Download/make some scripts.
 4. Profit?
 
+## Commands
+
+Commands require the permission node `placeholderapi.admin'
+* `/papijsp` - shows expansion info
+* `/papijsp list` - shows loaded scripts
+* '/papijsp reload' - reloads the javascript_placeholders.yml. This command is recommended over /papi reload because it does not interfere with PlaceholderAPI or reloading other expansions.
+
 ## Community Scripts
 
 Want to try out some pre-made scripts from the community and see what JavaScript-Expansion can do? 
