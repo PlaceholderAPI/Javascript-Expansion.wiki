@@ -26,7 +26,7 @@ hello_world:
   file: hello_world.js
 ```
 
-Then, after reloading PAPI (`/papi reload`) you can use your placeholder!
+Then, after reloading the javascript expansion (`/papijsp reload`) you can use your placeholder!
 
 To test it, run `/papi parse %javascript_hello_world%`
 
