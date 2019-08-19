@@ -28,7 +28,7 @@ hello_world:
 
 Then, after reloading the javascript expansion (`/papijsp reload`) you can use your placeholder!
 
-To test it, run `/papi parse %javascript_hello_world%`
+To test it, run `/papi parse me %javascript_hello_world%`
 
 And ta-da! ![example](https://i.imgur.com/1RdtmUR.png)
 
