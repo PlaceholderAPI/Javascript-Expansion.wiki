@@ -7,7 +7,7 @@
   - [Server Information](Advanced-Scripts#server-information)
   - [Storing Data](Advanced-Scripts#storing-data)
 
-### Links
-- **[Community Scripts](https://www.spigotmc.org/wiki/placeholderapi-javascript-expansion-scripts/)**
+### Useful
+- **[Community Scripts](Community-Scripts)**
 - **[CI Server](http://ci.extendedclip.com/job/Javascript-Expansion/lastBuild/)**
 - **[PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)**
