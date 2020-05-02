@@ -15,6 +15,7 @@ The JavaScript Expansion for PlaceholderAPI allows for expansions that wouldn't 
 ## Community Scripts
 
 ***
+### All Scripts
 * [**Random Integer Between**](#random-integer-between)
 * [**Data**](#data)
 * [**Has Permission**](#has-permission)
