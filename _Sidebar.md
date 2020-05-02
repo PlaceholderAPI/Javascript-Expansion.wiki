@@ -8,6 +8,6 @@
   - [Storing Data](Advanced-Scripts#storing-data)
 - **[Community Scripts](Community-Scripts)**
 
-### Useful
+### Links
 - **[CI Server](http://ci.extendedclip.com/job/Javascript-Expansion/lastBuild/)**
 - **[PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)**
