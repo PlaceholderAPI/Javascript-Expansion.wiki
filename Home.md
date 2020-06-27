@@ -13,7 +13,7 @@ Dev builds:
 
 Commands require the permission node `placeholderapi.js.admin`
 * `/jsexpansion` - Display expansion info.
-* `/jsexpansion reload` - Reloads the expansion. This command is recommended over /papi reload because it does not interfere with PlaceholderAPI or reloading other expansions.
+* `/jsexpansion reload` - Reloads the expansion. This command is recommended over /papi reload because it does not interfere with PlaceholderAPI or reloading other expansions. **Currently broken, please use `/papi reload` until further notice.**
 * `/jsexpansion list` - Display loaded scripts.
 
 The following commands require the `github_script_downloads` config option be set to true in the PlaceholderAPI config:
