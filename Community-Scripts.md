@@ -1132,7 +1132,10 @@ number_in_group_of_worlds:
 * `%javascript_listplayers_perm,staff.admin,amount%` - `2`
 * `%javascript_listplayers_world,building,3%` - `funnycube`
 
-**Save as** `listplayers.js`
+**Javascript Code**
+
+<details>
+  <summary>listplayers.js</summary>
 
 ```javascript
 var args0;
@@ -1308,6 +1311,7 @@ function onlineList() {
 }
 onlineList();
 ```
+</details>
 
 **Add to** `javascript_placeholders.yml`
 
