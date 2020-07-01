@@ -1120,12 +1120,12 @@ number_in_group_of_worlds:
 **Usage:**
 * `%javascript_listplayers_all,<type>%` - Matches all players
 * `%javascript_listplayers_perm,<permission>,<type>%` - Matches all players with `<permission>`
-* `%javascript_listplayers_world,<world>,<type>%` - Matches all players in <world>
+* `%javascript_listplayers_world,<world>,<type>%` - Matches all players in `<world>`
 
 **Types:**
 * `list` - Returns a list of players separated by `, `
 * `amount` - Returns amount of players matched
-* `<integer>` - Returns the # of the player matched.
+* `<integer>` - Returns the # of the player matched
 
 **Examples:**
 * `%javascript_listplayers_all,list%` - `Tanguygab, cj89898, funnycube, clip`
