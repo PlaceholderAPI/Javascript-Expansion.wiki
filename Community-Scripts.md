@@ -1125,7 +1125,7 @@ number_in_group_of_worlds:
 **Types:**
 * `list` - Returns a list of players separated by `, `
 * `amount` - Returns amount of players matched
-* `<integer>` - Returns the # of the player matched
+* `<integer>` - Returns the ordinal player matched
 
 **Examples:**
 * `%javascript_listplayers_all,list%` - `Tanguygab, cj89898, funnycube, clip`
