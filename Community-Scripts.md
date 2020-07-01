@@ -1132,7 +1132,7 @@ number_in_group_of_worlds:
 * `%javascript_listplayers_all,list%` - `Tanguygab, cj89898, funnycube, clip`
 * `%javascript_listplayers_perm,staff.admin,amount%` - `2`
 * `%javascript_listplayers_world,buildingworld+spawnworld,2%` - `funnycube`
-* `%javascript_listplayers_nearby,5,2%` - `Tanguygab, clip`
+* `%javascript_listplayers_nearby,5,list%` - `Tanguygab, clip`
 
 *You can also use `[placeholder]` for papi placeholders in addition to the javascript `{placeholder}`*
 
