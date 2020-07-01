@@ -1130,7 +1130,7 @@ number_in_group_of_worlds:
 **Examples:**
 * `%javascript_listplayers_all,list%` - `Tanguygab, cj89898, funnycube, clip`
 * `%javascript_listplayers_perm,staff.admin,amount%` - `2`
-* `%javascript_listplayers_world,building,3%` - `funnycube`
+* `%javascript_listplayers_world,building,2%` - `funnycube`
 
 **Javascript Code**
 
