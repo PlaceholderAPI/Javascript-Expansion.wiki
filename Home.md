@@ -29,6 +29,6 @@ From there use the 'git' subcommands to check out the scripts we have available 
 
 If you would like to contribute, simply submit a PR with your script!
 
-[Example scripts on Spigot](https://www.spigotmc.org/wiki/placeholderapi-javascript-expansion-scripts/)
+[Example scripts can be found here](https://github.com/PlaceholderAPI/Javascript-Expansion/wiki/Community-Scripts)
 
 ## [» Creating Your First Script](Your-First-Script)
