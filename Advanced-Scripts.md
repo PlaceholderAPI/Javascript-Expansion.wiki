@@ -40,9 +40,9 @@ Example (assuming the identifier is called _check_):
 
 Example:
 ```javascript
-kitName = args[0];
-placeholder = "essentials_has_kit_" + kitname;
-hasKit = PlaceholderAPI.static.setPlaceholders(BukkitPlayer, "%" + placeholder + "%");
+var kitName = args[0];
+var placeholder = "essentials_has_kit_" + kitname;
+var hasKit = PlaceholderAPI.static.setPlaceholders(BukkitPlayer, "%" + placeholder + "%");
 
 function hasKit(){
   if(hasKit == "yes"){
