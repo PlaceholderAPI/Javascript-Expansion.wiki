@@ -1084,7 +1084,7 @@ healthbar:
 * **Description:** A javascript placeholder to return the player's exp points.
 * **Usage:** `%javascript_exp_points%`
 
-**Save as** `player_exp.js`
+**Save as** `exp_points.js`
 
 ```javascript
 var player = BukkitPlayer
