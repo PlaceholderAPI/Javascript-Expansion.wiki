@@ -30,6 +30,7 @@ The JavaScript Expansion for PlaceholderAPI allows for expansions that wouldn't 
 * [**Cooldown**](#cooldown)
 * [**TokenEnchant Token Value**](#tokenenchant-token-value)
 * [**Health Bar**](#health-bar)
+* [**Player Exp Points**](#player-exp-points)
 * [**Number of Players in Group of Worlds**](#number-of-players-in-group-of-worlds)
 ***
 
