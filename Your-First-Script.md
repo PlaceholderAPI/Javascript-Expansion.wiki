@@ -13,6 +13,7 @@ helloWorld();
 ```
 
 As you can see, the scripts return one value.
+
 **NOTE: ** Semicolons (`;`) are not required in JS language. However, this is required with multiple statements stacked in 1 line of script
 
 ## Using Your Script
@@ -25,7 +26,7 @@ Specifying script engine is optional, as it will be defaulted to 'nashorn' if no
 ```YAML
 hello_world:
   file: hello_world.js
-  engine: nashorn #optional, can be deleted
+  engine: nashorn      #   optional, can be deleted
 ```
 
 Then, after reloading with JS-Expansion command (`/jsexpansion reload`) or PlaceholderAPI plugin (`/papi reload`), you can use your placeholder!
