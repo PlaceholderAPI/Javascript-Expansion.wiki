@@ -32,6 +32,7 @@ The JavaScript Expansion for PlaceholderAPI allows for expansions that wouldn't 
 * [**Health Bar**](#health-bar)
 * [**Player Exp Points**](#player-exp-points)
 * [**Number of Players in Group of Worlds**](#number-of-players-in-group-of-worlds)
+* [**Suffix Format**](#suffix-format)
 ***
 
 ### Random Integer Between
