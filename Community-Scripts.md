@@ -8,9 +8,8 @@ The JavaScript Expansion for PlaceholderAPI allows for expansions that wouldn't 
 1. Copy the config file code to `/plugins/PlaceholderAPI/javascript_placeholders.yml`
 
 ## How to Contribute
-1. Make a javascript expansion!
-1. Contact a staff member on the [HelpChat Discord](https://helpch.at/discord) to get it uploaded here!
-
+1. Make a javascript placeholder!
+2. Open a [issue](https://github.com/PlaceholderAPI/Javascript-Expansion/issues), explaining what it does, how it works and also posting the code in there.
 
 ## Community Scripts
 
