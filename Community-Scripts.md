@@ -10,6 +10,8 @@ The JavaScript Expansion for PlaceholderAPI allows for expansions that wouldn't 
 ## How to Contribute
 1. Make a javascript placeholder!
 2. Open an [issue](https://github.com/PlaceholderAPI/Javascript-Expansion/issues), explaining what it does, how it works and also posting the code in there.
+(You could also just update the existing ones if you think there's a better way to do what they do)
+3. Wait.
 
 ## Community Scripts
 
