@@ -4,7 +4,8 @@ Dev builds:
 [![Build Status](http://ci.extendedclip.com/job/Javascript-Expansion/badge/icon)](http://ci.extendedclip.com/job/Javascript-Expansion/)
 ## Installation
 
-1. Download the expansion using `/papi ecloud download javascript`
+1. Download the expansion from the [eCloud page](https://api.extendedclip.com/expansions/javascript/).
+2. Copy the expansion to the `/plugins/PlaceholderAPI/expansions/` folder.
 2. Reload PlaceholderAPI with `/papi reload`
 3. Download/make some scripts.
 4. Profit?
